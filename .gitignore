@@ -5,10 +5,16 @@ dist/
 # Python
 backend/.venv/
 .venv/
+env/
 __pycache__/
 *.pyc
 .pytest_cache/
 backend/.pytest_cache/
+
+# Data/cache artifacts
+*.parquet
+data/cache/
+backend/data/cache/
 
 # OS/editor
 .DS_Store
