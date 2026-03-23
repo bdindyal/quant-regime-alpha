@@ -1,0 +1,23 @@
+[project]
+name = "regime-aware-equity-alpha-platform"
+version = "0.1.0"
+description = "Regime-aware equity research platform backend + Streamlit app."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pandas_datareader>=0.10",
+  "pyarrow>=15.0",
+  "scikit-learn>=1.4",
+  "streamlit>=1.31",
+  "plotly>=5.18",
+  "yfinance>=0.2",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+]
+
+[tool.uv]
+dev-dependencies = [
+  "ruff>=0.3",
+  "pytest>=8.0",
+]

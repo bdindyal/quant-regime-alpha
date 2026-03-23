@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+regime_aware_equity_alpha_platform.egg-info/PKG-INFO
+regime_aware_equity_alpha_platform.egg-info/SOURCES.txt
+regime_aware_equity_alpha_platform.egg-info/dependency_links.txt
+regime_aware_equity_alpha_platform.egg-info/requires.txt
+regime_aware_equity_alpha_platform.egg-info/top_level.txt
+tests/test_api_contract.py
+tests/test_backtest.py
+tests/test_data.py
+tests/test_features.py
+tests/test_regime.py

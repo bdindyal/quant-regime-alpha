@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: regime-aware-equity-alpha-platform
+Version: 0.1.0
+Summary: Regime-aware equity research platform backend + Streamlit app.
+Requires-Python: <3.13,>=3.11
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.1
+Requires-Dist: pandas_datareader>=0.10
+Requires-Dist: pyarrow>=15.0
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: streamlit>=1.31
+Requires-Dist: plotly>=5.18
+Requires-Dist: yfinance>=0.2
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn>=0.27
