@@ -30,18 +30,6 @@ Conditioning cross-sectional equity models on market regime should improve risk-
   - ADV filter, max weight, max turnover, optional beta neutrality
 - Evaluate with in-sample + out-of-sample split, bootstrap CIs, and regime decomposition.
 
-### Key Results (replace with your latest run values)
-Use the exported report and Research Lab outputs from your latest run to fill this table before interviews:
-
-| Metric | Naive | Regime-aware | Delta |
-|---|---:|---:|---:|
-| Sharpe | `TBD` | `TBD` | `TBD` |
-| CAGR | `TBD` | `TBD` | `TBD` |
-| Max Drawdown | `TBD` | `TBD` | `TBD` |
-| OOS Sharpe (last 52 rebalances) | `TBD` | `TBD` | `TBD` |
-| Beta-adjusted Sharpe | `TBD` | `TBD` | `TBD` |
-| Estimated Capacity | `TBD` | `TBD` | `TBD` |
-
 ### Failure Modes / Risks
 - Regime misspecification: poor labels can hurt model selection.
 - Non-stationarity: historical relationships can break in new market regimes.
@@ -147,10 +135,6 @@ Additional E2E modes:
 npm run test:e2e:headed
 npm run test:e2e:ui
 ```
-
-## Interview Prep Pack
-- Technical defense guide: `docs/TECHNICAL_DEFENSE.md`
-- Interview prep plan: `docs/INTERVIEW_PREP.md`
 
 ## Notes
 - Models include Ridge regression and a Gradient Boosting baseline.
